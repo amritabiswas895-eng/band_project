@@ -1,0 +1,314 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+@font-face {
+    font-family: "Lato",
+        sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    display: inline-block;
+}
+
+li {
+    text-decoration: none;
+}
+
+/* common elements */
+.container {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding:0 24px ;
+}
+
+.section {
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+
+.row {
+    display:flex;
+    flex-wrap: nowrap;
+    margin: 0 -24px;
+    align-items: center;
+}
+.col{
+    display: flex;
+    padding: 0 24px;
+}
+.col-33{
+    width: 33%;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+h2{
+    font-size: 30px;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-weight: 400;
+}
+p{
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: gray;
+}
+
+/* navbar */
+.navbar {
+    background-color: black;
+    color: white;
+    padding: 15px 0;
+    /* position: relative; */
+}
+
+.navitems {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navitems a{
+    color: white;
+}
+
+.navlist {
+    display: flex;
+}
+
+.navlist li {
+    /* margin-right: 30px; */
+    padding: 0 15px;
+}
+
+.navlist li a {
+    color: white;
+    font-size: 15px;
+    text-transform: uppercase;
+}
+/* banner */
+.banner {
+    background-image: url(../images/banner_image.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+}
+.banner_text {
+    text-align: center;
+}
+
+.banner h1 {
+    color: white;
+    position: relative;
+}
+.banner p {
+    color: white;
+    position: relative;
+    margin-bottom: 10px;
+    font-size: 15px;
+    font-weight: 400;
+}
+/* about */
+.abt_content{
+    max-width: 800px;
+    /* border:1px solid yellowgreen; */
+    margin-bottom: 20px;
+    margin: 0 auto;
+    
+}
+.abt_text{
+    text-align: center;
+    margin-bottom: 15px;
+}
+.abt_text h2{
+    font-weight: 400;
+    
+}
+.abt_text .p1  {
+    color: rgb(112, 112, 112);
+    font-weight: 500;
+}
+.abt_text p{
+    letter-spacing: 0.5px;
+}
+.abt_card{
+    display: inline-block;
+    align-items: center;
+    padding: 50px;
+}
+.abt_card p{
+    text-align: center;
+    margin-bottom: 10px;
+}
+.abt_card img{
+    width: 150px;
+}
+/* TICKETS */
+.tickets {
+    background-color: black;
+}
+.tickets_content{
+    /* border: 1px solid yellowgreen; */
+    color: white;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    /* margin-bottom: 20px; */
+}
+.tickets_content .datetext{
+    margin-bottom: 50px;
+}
+.soldlist{
+    /* border: 1px solid yellowgreen; */
+    background-color: white;
+    color: black;
+    width: 100%;
+    text-align: left; 
+}
+.soldlist li{
+    border-bottom: 1px solid gray;
+    margin-bottom: 10px;
+    padding:  10px;
+    align-items: center;
+    
+}
+.soldlist li .sold{
+    background-color: rgb(201, 4, 4);
+    color: white;
+    padding: 5px;
+    margin-left: 10px;
+}
+.soldlist li .num{
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    border-radius: 100%;
+    color: white;
+    padding: 10px;
+    margin-left: 90%;
+    width: 100px;
+    height: 100px;
+    /* text-align: end; */
+}
+.ticket_card{
+    background-color: white;
+    color: black;
+    margin-bottom: 16px;
+    display: inline-block;
+    width: 100%;
+    /* max-width: 800px; */
+
+}
+.ticket_card img{
+    width: 100%;
+    display: block;
+    height: auto;
+}
+.ticket_card .cardtext{
+    padding: 10px;
+    text-align: left;
+    paddding: 20px;
+}
+.ticket_card .cardtext h3{
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+.ticket_card .cardtext h4{
+     font-size: 15px;
+    margin-bottom: 16px;
+    color: gray;
+}
+.ticket_card .cardtext h4{
+     font-size: 14px;
+    margin-bottom: 16px;
+}
+.ticket_card .cardtext p{
+     font-size: 15px;
+    margin-bottom: 16px;
+}
+.ticket_card .cardtext a{
+    background-color: black;
+    color: white;
+    padding: 10px;
+
+}
+/* contact */
+.contact{
+    margin: 0 auto;
+    color: black;
+}
+.contact .row{
+    margin: 0 auto;
+    max-width: 800px;
+    padding: 20px;
+}
+.contact_text{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.cont_detail p{
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: black;
+    margin: 10px;
+}
+.cont_detail p i{
+    font-size: 16px;
+}
+.cont_form{
+    width:100% ;
+    padding: 20px;
+}
+.cont_form input{ 
+    padding: 10px;
+    margin-bottom: 10px;
+    
+}
+.cont_form textarea{
+    width: 100%;
+    margin-bottom: 10px;
+    /* border: 1px solid rgb(186, 184, 184); */
+}
+.send{
+    text-align: right;
+}
+.send [input="submit"]{
+    background-color: black;
+}
+/* map */
+.map{
+    margin: 0 auto;
+    width: 100%;
+}
+/* footer */
+.footer{
+    text-align: center;
+    
+}
+.icons {
+    margin-bottom: 15px;
+}
+.icons a{
+    color: gray;
+    font-size: 24px;
+}
